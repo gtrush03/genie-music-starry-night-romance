@@ -1,0 +1,22 @@
+{
+  "title": "Starry Night Romance",
+  "description": "A theatrical art-song about Vincent van Gogh and his muse Derry Lennox in 1880s Arles — wistful, painterly, yearning.",
+  "music_prompt": "Theatrical art-song ballad, 1880s Provence, 76 BPM in E major. Intimate baritone vocal (conversational, yearning), arco cello counterpoint, impressionist piano voicings (whole-tone harmonies), fingerpicked classical guitar bridge. Sparse opening (voice + cello) builds to strings ensemble by final chorus. Narrative: artist Vincent and his muse Derry in Arles, themes of light, obsession, eternal love. [Intro 0:00] [Verse 1 0:20] [Chorus 0:55] [Verse 2 1:25] [Chorus 2:00] [Bridge 2:35 guitar+voice sparse] [Final Chorus 3:05 full ensemble] [Outro 3:40]. Subtle reverb, natural breathing, 3:45 total.",
+  "cover_prompt": "Oil painting of a starry night over Arles, Provence. Two figures silhouetted against the swirling sky — one standing at an easel, the other beside him, their shadows merging. The palette is deep indigo and midnight blue overhead, warm ochre and burnt sienna on the earth. Brushstrokes are visible and painterly, reminiscent of late-19th-century impressionism. The composition is square, with the figures in the lower half and the starry cosmos dominating the upper two-thirds. No text, no faces, no logos, high contrast, square format.",
+  "tags": {
+    "genre": "Art-song / Theatrical Ballad",
+    "tempo": "76 BPM",
+    "key": "E Major",
+    "vocals": "Baritone, conversational, yearning"
+  },
+  "interpretation": {
+    "mood": "cinematic",
+    "palette": {
+      "bg": "#1a1a2e",
+      "glow": "#d4a57466",
+      "accent": "#d4a574",
+      "accent_soft": "#64524a"
+    },
+    "accent_symbol": "✦"
+  }
+}
